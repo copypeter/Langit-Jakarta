@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 
 import 'api_service.dart';
 import 'models.dart';
+import 'screens/about_screen.dart';
+import 'screens/forecast_screen.dart';
+import 'screens/today_screen.dart';
 import 'widgets.dart';
 
 class HomePage extends StatefulWidget {
@@ -15,6 +18,7 @@ class _HomePageState extends State<HomePage> {
   final _api = ApiService();
   AirQualityResponse? _data;
   String? _error;
+  int _tab = 0;
 
   @override
   void initState() {
@@ -39,44 +43,40 @@ class _HomePageState extends State<HomePage> {
     }
   }
 
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(body: SafeArea(child: _body()));
-  }
-
   Widget _body() {
+    if (_tab == 2) return AboutScreen(_data);
     final data = _data;
     if (data == null) {
       return _error == null
           ? const LoadingView()
           : ErrorView(message: _error!, onRetry: _load);
     }
-    const heading = TextStyle(fontSize: 17, fontWeight: FontWeight.bold);
     return RefreshIndicator(
       onRefresh: _load,
-      child: ListView(
-        physics: const AlwaysScrollableScrollPhysics(),
-        padding: const EdgeInsets.all(20),
-        children: [
-          Text(data.city,
-              style:
-                  const TextStyle(fontSize: 28, fontWeight: FontWeight.w800)),
-          Text('Diperbarui ${updatedLabel(data.updatedAt)}'),
-          const SizedBox(height: 16),
-          HeroCard(data.forecast.first),
-          const SizedBox(height: 8),
-          const Text(
-              'Hanya PM2.5 yang diprediksi model AI. Suhu dan kondisi cuaca '
-              'adalah pengamatan terakhir, bukan prediksi.',
-              style: TextStyle(fontSize: 12, color: Colors.black54)),
-          const SizedBox(height: 20),
-          const Text('Tren PM2.5, 7 hari', style: heading),
-          const SizedBox(height: 8),
-          TrendChart(data.forecast),
-          const SizedBox(height: 20),
-          const Text('Rincian harian', style: heading),
-          const SizedBox(height: 8),
-          for (final day in data.forecast) DayTile(day),
+      child: _tab == 0 ? TodayScreen(data) : ForecastScreen(data),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: SafeArea(child: _body()),
+      bottomNavigationBar: NavigationBar(
+        selectedIndex: _tab,
+        onDestinationSelected: (i) => setState(() => _tab = i),
+        destinations: const [
+          NavigationDestination(
+              icon: Icon(Icons.home_outlined),
+              selectedIcon: Icon(Icons.home),
+              label: 'Hari Ini'),
+          NavigationDestination(
+              icon: Icon(Icons.calendar_month_outlined),
+              selectedIcon: Icon(Icons.calendar_month),
+              label: '7 Hari'),
+          NavigationDestination(
+              icon: Icon(Icons.info_outline),
+              selectedIcon: Icon(Icons.info),
+              label: 'Tentang'),
         ],
       ),
     );

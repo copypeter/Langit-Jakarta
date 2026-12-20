@@ -13,8 +13,12 @@ class LangitJakartaApp extends StatelessWidget {
       title: 'Langit Jakarta',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorSchemeSeed: const Color(0xFF12232E),
-        scaffoldBackgroundColor: const Color(0xFFF3F6F8),
+        colorSchemeSeed: const Color(0xFF1976D2),
+        scaffoldBackgroundColor: const Color(0xFFF1F6FB),
+        navigationBarTheme: const NavigationBarThemeData(
+          backgroundColor: Colors.white,
+          indicatorColor: Colors.transparent,
+        ),
       ),
       home: const HomePage(),
     );

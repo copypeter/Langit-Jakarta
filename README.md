@@ -15,7 +15,7 @@ topik SDG 11 (Sustainable Cities and Communities): *air pollution in densely pop
 | `backend/data/` | `jakarta_daily_tft.csv` (data model), dataset pendukung ISPU, stasiun, provinsi, `climate_data.zip` |
 | `backend/model/` | `tft_jakarta_best.ckpt` (checkpoint TFT, pytorch-lightning 2.6.6) |
 | `notebooks/` | `TugasAkhirAI.ipynb` (Colab): pembuatan data harian, training TFT, uji API |
-| `docs/` | `design/` (Figma), `evaluasi_model.md` dan `.json` (hasil evaluasi) |
+| `docs/` | `design/` (Figma), `screenshots/` (tampilan app), `evaluasi_model.md` dan `.json` (hasil evaluasi) |
 
 ## Cara kerja
 1. Model membaca 14 hari terakhir data Jakarta (`jakarta_daily_tft.csv`, 2 Jan sampai 22 Okt 2026).
@@ -59,7 +59,9 @@ APK hanya untuk Android.
 { "city": "Jakarta", "updated_at": "2026-10-22",
   "forecast_7_days": [
     { "date": "2026-10-23", "temp_c": 30.9, "condition": "Hujan",
-      "pm25": 89.64, "aqi_category": "Tidak Sehat" } ] }
+      "pm25": 89.64, "aqi_category": "Tidak Sehat" } ],
+  "latest_observation": { "date": "2026-10-22", "temp_c": 30.9, "humidity_pct": 71.2,
+                          "wind_kmh": 5.7, "rainfall_mm": 14.4 } }
 ```
 
 ## Catatan data

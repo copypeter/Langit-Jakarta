@@ -24,6 +24,7 @@ class ForecastDay {
       );
 
   AqiStyle get style => AqiStyle.of(aqiCategory);
+  int get level => AqiStyle.levelOf(aqiCategory);
 
   IconData get icon {
     final c = condition.toLowerCase();
@@ -34,15 +35,42 @@ class ForecastDay {
   }
 }
 
+/// Pengamatan terakhir pada data (bukan prediksi).
+class Observation {
+  final DateTime date;
+  final double tempC;
+  final double humidityPct;
+  final double windKmh;
+  final double rainfallMm;
+
+  const Observation({
+    required this.date,
+    required this.tempC,
+    required this.humidityPct,
+    required this.windKmh,
+    required this.rainfallMm,
+  });
+
+  factory Observation.fromJson(Map<String, dynamic> json) => Observation(
+        date: DateTime.parse(json['date'] as String),
+        tempC: (json['temp_c'] as num).toDouble(),
+        humidityPct: (json['humidity_pct'] as num).toDouble(),
+        windKmh: (json['wind_kmh'] as num).toDouble(),
+        rainfallMm: (json['rainfall_mm'] as num).toDouble(),
+      );
+}
+
 class AirQualityResponse {
   final String city;
   final DateTime updatedAt;
   final List<ForecastDay> forecast;
+  final Observation? observation;
 
   const AirQualityResponse({
     required this.city,
     required this.updatedAt,
     required this.forecast,
+    this.observation,
   });
 
   factory AirQualityResponse.fromJson(Map<String, dynamic> json) =>
@@ -52,6 +80,10 @@ class AirQualityResponse {
         forecast: (json['forecast_7_days'] as List)
             .map((e) => ForecastDay.fromJson(e as Map<String, dynamic>))
             .toList(),
+        observation: json['latest_observation'] == null
+            ? null
+            : Observation.fromJson(
+                json['latest_observation'] as Map<String, dynamic>),
       );
 }
 
@@ -62,6 +94,20 @@ class AqiStyle {
   final String advice;
 
   const AqiStyle(this.main, this.soft, this.advice);
+
+  /// Urutan kategori dari terbaik ke terburuk (sama dengan main.py).
+  static const categories = [
+    'Baik',
+    'Sedang',
+    'Tidak Sehat',
+    'Sangat Tidak Sehat',
+    'Berbahaya',
+  ];
+
+  static int levelOf(String category) => categories
+      .map((c) => c.toLowerCase())
+      .toList()
+      .indexOf(category.trim().toLowerCase());
 
   static AqiStyle of(String category) => switch (category.trim().toLowerCase()) {
         'baik' => const AqiStyle(Color(0xFF1E7F4F), Color(0xFFD5F0E0),
@@ -94,3 +140,18 @@ String updatedLabel(DateTime d) {
   String two(int n) => n.toString().padLeft(2, '0');
   return '${shortDate(w)} ${w.year}, ${two(w.hour)}.${two(w.minute)} WIB';
 }
+
+const _daysLong = [
+  'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu', 'Minggu'
+];
+const _monthsLong = [
+  'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
+  'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
+];
+
+/// Contoh: Jumat, 23 Oktober 2026
+String fullDate(DateTime d) =>
+    '${_daysLong[d.weekday - 1]}, ${d.day} ${_monthsLong[d.month - 1]} ${d.year}';
+
+/// Contoh: 23 Okt
+String dayMonth(DateTime d) => '${d.day} ${_months[d.month - 1]}';

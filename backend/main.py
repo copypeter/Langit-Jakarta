@@ -122,9 +122,18 @@ def run_forecast_7_days():
             "aqi_category": categorize_pm25(pm_clean),
         })
 
+    last_row = last_window.iloc[-1]
     return {
         "city": "Jakarta",
         "updated_at": last_date.strftime("%Y-%m-%d"),
+        # Pengamatan terakhir (bukan prediksi), ditampilkan app sebagai info cuaca.
+        "latest_observation": {
+            "date": last_date.strftime("%Y-%m-%d"),
+            "temp_c": round(float(last_row["ambient_temperature_celsius"]), 1),
+            "humidity_pct": round(float(last_row["relative_humidity_pct"]), 1),
+            "wind_kmh": round(float(last_row["wind_speed_kmh"]), 1),
+            "rainfall_mm": round(float(last_row["rainfall_intensity_mm"]), 1),
+        },
         "forecast_7_days": forecast_list,
     }
 

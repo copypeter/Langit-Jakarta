@@ -1,6 +1,13 @@
 {
   "city": "Jakarta",
   "updated_at": "2026-10-22",
+  "latest_observation": {
+    "date": "2026-10-22",
+    "temp_c": 30.9,
+    "humidity_pct": 71.2,
+    "wind_kmh": 5.7,
+    "rainfall_mm": 14.4
+  },
   "forecast_7_days": [
     {
       "date": "2026-10-23",

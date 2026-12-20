@@ -1,0 +1,51 @@
+{
+  "jumlah_window_validasi": 24,
+  "horizon_hari": 7,
+  "hari_train": 264,
+  "pm25_aktual_val": {
+    "mean": 65.77,
+    "std": 15.31,
+    "min": 34.4,
+    "max": 100.2
+  },
+  "pm25_prediksi_val": {
+    "mean": 88.03,
+    "min": 84.5,
+    "max": 95.0
+  },
+  "metrik": [
+    {
+      "model": "TFT (median)",
+      "MAE": 24.43,
+      "RMSE": 27.69,
+      "MAPE_persen": 44.0,
+      "bias_pred_minus_aktual": 22.26,
+      "akurasi_kategori_persen": 83.3
+    },
+    {
+      "model": "Ulang nilai terakhir",
+      "MAE": 14.29,
+      "RMSE": 18.24,
+      "MAPE_persen": 23.6,
+      "bias_pred_minus_aktual": 3.17,
+      "akurasi_kategori_persen": 76.8
+    },
+    {
+      "model": "Rata-rata data train",
+      "MAE": 14.37,
+      "RMSE": 16.89,
+      "MAPE_persen": 25.0,
+      "bias_pred_minus_aktual": 7.13,
+      "akurasi_kategori_persen": 83.3
+    }
+  ],
+  "MAE_TFT_per_hari_ke_depan": [
+    22.59,
+    24.6,
+    23.69,
+    23.85,
+    24.76,
+    25.05,
+    26.49
+  ]
+}

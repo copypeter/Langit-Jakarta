@@ -11,10 +11,11 @@ topik SDG 11 (Sustainable Cities and Communities): *air pollution in densely pop
 | Folder | Isi |
 |---|---|
 | `app/` | Aplikasi Flutter (`lib/`, `assets/forecast.json`, `test/`, `android/`) |
-| `backend/` | API FastAPI (`main.py`), `export_forecast.py`, `requirements.txt` |
+| `backend/` | API FastAPI (`main.py`), `export_forecast.py`, `evaluate.py`, `requirements.txt` |
 | `backend/data/` | `jakarta_daily_tft.csv` (data model), dataset pendukung ISPU, stasiun, provinsi, `climate_data.zip` |
 | `backend/model/` | `tft_jakarta_best.ckpt` (checkpoint TFT, pytorch-lightning 2.6.6) |
-| `docs/design/` | Desain Figma (Home, Prediksi 7 Hari, Detail Hari) |
+| `notebooks/` | `TugasAkhirAI.ipynb` (Colab): pembuatan data harian, training TFT, uji API |
+| `docs/` | `design/` (Figma), `evaluasi_model.md` dan `.json` (hasil evaluasi) |
 
 ## Cara kerja
 1. Model membaca 14 hari terakhir data Jakarta (`jakarta_daily_tft.csv`, 2 Jan sampai 22 Okt 2026).
@@ -65,6 +66,10 @@ APK hanya untuk Android.
 `indonesia_kualitas_udara_ispu_enriched.csv` memiliki kolom turunan (mis. `cot_atmospheric_health_rationale`,
 `confidence_score`) yang tampak dihasilkan otomatis. Asal dan cara pembuatan data harus dijelaskan di laporan.
 
+## Evaluasi model (ringkas)
+Pada 30 hari validasi, TFT mendapat MAE 24,4 µg/m³, lebih buruk dari baseline "ulang nilai terakhir" (14,3) dan
+"rata-rata data" (14,4). Prediksinya hampir konstan (sekitar 88). Rincian dan penjelasan ada di
+[`docs/evaluasi_model.md`](docs/evaluasi_model.md). Jalankan ulang: `cd backend && python evaluate.py`.
+
 ## Belum ada di repo
-Notebook training dan evaluasi model (MAE/RMSE, pembagian data), kode pembuat `jakarta_daily_tft.csv`,
-laporan, buku petunjuk, form kontribusi, AI Use Declaration, dan presentasi.
+Perbaikan model (lihat evaluasi), laporan, buku petunjuk, form kontribusi, AI Use Declaration, dan presentasi.

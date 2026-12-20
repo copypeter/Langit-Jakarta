@@ -61,7 +61,7 @@ Path data dan model relatif terhadap `main.py`. Ganti lewat environment variable
 (mis. di Colab).
 
 ## Memasang APK di HP Android
-1. Unduh `app-release.apk` dari halaman **Releases**.
+1. Unduh `LangitJakarta-v1.1.0.apk` dari branch [`apk-build`](../../blob/apk-build/LangitJakarta-v1.1.0.apk) (tombol *Download raw file*; repo private, perlu login dan akses). Atau build sendiri dengan perintah di atas.
 2. Buka file di HP dan izinkan "Install unknown apps" bila diminta.
 3. Jika Play Protect memberi peringatan, pilih "Install anyway" (APK memakai debug key, bukan Play Store).
 

@@ -1,0 +1,10 @@
+# Versi yang diuji menjalankan main.py dan memuat tft_jakarta_best.ckpt
+# (checkpoint dibuat dengan pytorch-lightning 2.6.6). Instal torch versi CPU:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+lightning==2.6.6
+pytorch-forecasting==1.8.0
+pandas==3.0.6
+numpy==2.4.6
+fastapi==0.168.3
+uvicorn==0.58.0

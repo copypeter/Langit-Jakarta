@@ -1,0 +1,55 @@
+{
+  "city": "Jakarta",
+  "updated_at": "2026-10-22",
+  "forecast_7_days": [
+    {
+      "date": "2026-10-23",
+      "temp_c": 30.9,
+      "condition": "Hujan",
+      "pm25": 89.64,
+      "aqi_category": "Tidak Sehat"
+    },
+    {
+      "date": "2026-10-24",
+      "temp_c": 30.9,
+      "condition": "Hujan",
+      "pm25": 89.73,
+      "aqi_category": "Tidak Sehat"
+    },
+    {
+      "date": "2026-10-25",
+      "temp_c": 30.9,
+      "condition": "Hujan",
+      "pm25": 88.99,
+      "aqi_category": "Tidak Sehat"
+    },
+    {
+      "date": "2026-10-26",
+      "temp_c": 30.9,
+      "condition": "Hujan",
+      "pm25": 89.35,
+      "aqi_category": "Tidak Sehat"
+    },
+    {
+      "date": "2026-10-27",
+      "temp_c": 30.9,
+      "condition": "Hujan",
+      "pm25": 87.2,
+      "aqi_category": "Tidak Sehat"
+    },
+    {
+      "date": "2026-10-28",
+      "temp_c": 30.9,
+      "condition": "Hujan",
+      "pm25": 86.44,
+      "aqi_category": "Tidak Sehat"
+    },
+    {
+      "date": "2026-10-29",
+      "temp_c": 30.9,
+      "condition": "Hujan",
+      "pm25": 86.38,
+      "aqi_category": "Tidak Sehat"
+    }
+  ]
+}

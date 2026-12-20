@@ -1,0 +1,5 @@
+# dibuat otomatis saat model dijalankan
+lightning_logs/
+__pycache__/
+*.pyc
+.venv/

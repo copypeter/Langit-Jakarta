@@ -1,2 +1,77 @@
-# Langit-Jakarta
-AOL AI 
+# Langit Jakarta
+
+Aplikasi mobile (Flutter) untuk melihat **prediksi kualitas udara (PM2.5) Jakarta 7 hari ke depan**,
+ditenagai model **Temporal Fusion Transformer (TFT)**. Proyek AoL Artificial Intelligence (COMP6065001),
+topik SDG 11 (Sustainable Cities and Communities): *air pollution in densely populated areas*.
+
+> **Ruang lingkup prediksi.** Model AI hanya memprediksi **PM2.5** untuk 7 hari. Suhu dan kondisi cuaca
+> pada aplikasi adalah **pengamatan terakhir** pada data (bukan prediksi) dan ditandai demikian di layar.
+
+## Struktur
+| Folder | Isi |
+|---|---|
+| `app/` | Aplikasi Flutter (`lib/`, `assets/forecast.json`, `test/`, `android/`) |
+| `backend/` | API FastAPI (`main.py`), `export_forecast.py`, `evaluate.py`, `requirements.txt` |
+| `backend/data/` | `jakarta_daily_tft.csv` (data model), dataset pendukung ISPU, stasiun, provinsi, `climate_data.zip` |
+| `backend/model/` | `tft_jakarta_best.ckpt` (checkpoint TFT, pytorch-lightning 2.6.6) |
+| `notebooks/` | `TugasAkhirAI.ipynb` (Colab): pembuatan data harian, training TFT, uji API |
+| `docs/` | `design/` (Figma), `screenshots/` (tampilan app), `evaluasi_model.md` dan `.json` (hasil evaluasi) |
+
+## Cara kerja
+1. Model membaca 14 hari terakhir data Jakarta (`jakarta_daily_tft.csv`, 2 Jan sampai 22 Okt 2026).
+2. Model memprediksi PM2.5 untuk 7 hari berikutnya (23 sampai 29 Okt 2026), lalu dikelompokkan jadi kategori
+   Baik / Sedang / Tidak Sehat / Sangat Tidak Sehat / Berbahaya.
+3. Hasilnya disimpan sebagai `app/assets/forecast.json`. **Prototype membaca file ini**, jadi app jalan
+   offline tanpa server.
+
+## Menjalankan aplikasi
+Butuh Flutter SDK 3.x dan Android SDK.
+```bash
+cd app
+flutter pub get
+flutter run                  # HP atau emulator
+flutter test
+flutter build apk --release  # app/build/app/outputs/flutter-apk/app-release.apk
+```
+Memakai backend langsung (bukan data tetap):
+`flutter run --dart-define=API_BASE_URL=http://alamat-server:8000`
+
+## Menjalankan backend
+```bash
+cd backend
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install -r requirements.txt
+uvicorn main:app --port 8000     # GET /predict
+python export_forecast.py        # perbarui app/assets/forecast.json
+```
+Path data dan model relatif terhadap `main.py`. Ganti lewat environment variable `DATA_PATH` dan `CKPT_PATH`
+(mis. di Colab).
+
+## Memasang APK di HP Android
+1. Unduh `app-release.apk` dari halaman **Releases**.
+2. Buka file di HP dan izinkan "Install unknown apps" bila diminta.
+3. Jika Play Protect memberi peringatan, pilih "Install anyway" (APK memakai debug key, bukan Play Store).
+
+APK hanya untuk Android.
+
+## Format JSON
+```json
+{ "city": "Jakarta", "updated_at": "2026-10-22",
+  "forecast_7_days": [
+    { "date": "2026-10-23", "temp_c": 30.9, "condition": "Hujan",
+      "pm25": 89.64, "aqi_category": "Tidak Sehat" } ],
+  "latest_observation": { "date": "2026-10-22", "temp_c": 30.9, "humidity_pct": 71.2,
+                          "wind_kmh": 5.7, "rainfall_mm": 14.4 } }
+```
+
+## Catatan data
+`indonesia_kualitas_udara_ispu_enriched.csv` memiliki kolom turunan (mis. `cot_atmospheric_health_rationale`,
+`confidence_score`) yang tampak dihasilkan otomatis. Asal dan cara pembuatan data harus dijelaskan di laporan.
+
+## Evaluasi model (ringkas)
+Pada 30 hari validasi, TFT mendapat MAE 24,4 µg/m³, lebih buruk dari baseline "ulang nilai terakhir" (14,3) dan
+"rata-rata data" (14,4). Prediksinya hampir konstan (sekitar 88). Rincian dan penjelasan ada di
+[`docs/evaluasi_model.md`](docs/evaluasi_model.md). Jalankan ulang: `cd backend && python evaluate.py`.
+
+## Belum ada di repo
+Perbaikan model (lihat evaluasi), laporan, buku petunjuk, form kontribusi, AI Use Declaration, dan presentasi.

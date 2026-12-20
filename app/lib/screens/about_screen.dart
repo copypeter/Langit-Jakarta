@@ -6,7 +6,8 @@ import '../widgets.dart';
 /// Tab "Tentang": cakupan, cara kerja, dan evaluasi model apa adanya.
 class AboutScreen extends StatelessWidget {
   final AirQualityResponse? data;
-  const AboutScreen(this.data, {super.key});
+  final VoidCallback? onOpenDemo;
+  const AboutScreen(this.data, {super.key, this.onOpenDemo});
 
   Widget _section(String title, String body) => Padding(
         padding: const EdgeInsets.only(bottom: 12),
@@ -28,6 +29,40 @@ class AboutScreen extends StatelessWidget {
     return ListView(padding: const EdgeInsets.all(16), children: [
       const ScreenTitle('Tentang', 'Langit Jakarta · prototype'),
       const SizedBox(height: 14),
+      if (onOpenDemo != null)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 12),
+          child: Material(
+            color: kBlue,
+            borderRadius: BorderRadius.circular(18),
+            child: InkWell(
+              borderRadius: BorderRadius.circular(18),
+              onTap: onOpenDemo,
+              child: const Padding(
+                padding: EdgeInsets.all(16),
+                child: Row(children: [
+                  Icon(Icons.science_outlined, color: Colors.white, size: 30),
+                  SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text('Mode Demo',
+                              style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 17,
+                                  fontWeight: FontWeight.w800)),
+                          Text(
+                              'Majukan atau mundurkan tanggal, bandingkan prediksi dengan data aktual.',
+                              style: TextStyle(color: Colors.white)),
+                        ]),
+                  ),
+                  Icon(Icons.chevron_right, color: Colors.white),
+                ]),
+              ),
+            ),
+          ),
+        ),
       _section('Apa ini?',
           'Aplikasi prototype untuk melihat prediksi kualitas udara (PM2.5) '
           'Jakarta 7 hari ke depan. Proyek AoL Artificial Intelligence, SDG 11 '

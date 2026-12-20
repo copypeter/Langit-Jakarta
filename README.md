@@ -11,7 +11,7 @@ topik SDG 11 (Sustainable Cities and Communities): *air pollution in densely pop
 | Folder | Isi |
 |---|---|
 | `app/` | Aplikasi Flutter (`lib/`, `assets/forecast.json`, `test/`, `android/`) |
-| `backend/` | API FastAPI (`main.py`), `export_forecast.py`, `evaluate.py`, `requirements.txt` |
+| `backend/` | API FastAPI (`main.py`), `export_forecast.py`, `export_demo.py`, `evaluate.py`, `requirements.txt` |
 | `backend/data/` | `jakarta_daily_tft.csv` (data model), dataset pendukung ISPU, stasiun, provinsi, `climate_data.zip` |
 | `backend/model/` | `tft_jakarta_best.ckpt` (checkpoint TFT, pytorch-lightning 2.6.6) |
 | `notebooks/` | `TugasAkhirAI.ipynb` (Colab): pembuatan data harian, training TFT, uji API |
@@ -23,6 +23,19 @@ topik SDG 11 (Sustainable Cities and Communities): *air pollution in densely pop
    Baik / Sedang / Tidak Sehat / Sangat Tidak Sehat / Berbahaya.
 3. Hasilnya disimpan sebagai `app/assets/forecast.json`. **Prototype membaca file ini**, jadi app jalan
    offline tanpa server.
+
+## Mode Demo
+Data utama selalu sama (prediksi 23 sampai 29 Okt 2026). Untuk menguji lebih banyak kasus, buka tab **Tentang**, lalu
+kartu **Mode Demo**:
+- Mundur atau maju 1 hari (atau geser slider) pada 31 tanggal: **22 Sep sampai 22 Okt 2026**. Model hanya diberi data
+  sampai tanggal itu, dan tanggal-tanggal ini tidak dipakai saat training.
+- Prediksi dibandingkan dengan nilai aktual (grafik, tabel selisih, kategori cocok atau tidak).
+- Skor tanggal itu dan skor seluruh rentang (24 tanggal dengan 7 hari aktual lengkap), dibandingkan dengan tebakan
+  sederhana "ulang nilai terakhir" dan "rata-rata data train".
+- Tab Hari Ini dan 7 Hari ikut menampilkan data tanggal pilihan, dengan banner kuning dan tombol kembali.
+
+Semua jalan offline dari `app/assets/demo.json`. Ini bukan admin panel (tidak ada login atau edit data).
+Buat ulang filenya: `cd backend && python export_demo.py`.
 
 ## Menjalankan aplikasi
 Butuh Flutter SDK 3.x dan Android SDK.

@@ -1,0 +1,1972 @@
+{
+ "info": {
+  "model": "Temporal Fusion Transformer (pytorch-forecasting)",
+  "checkpoint_epoch": 30,
+  "parameters": 25400,
+  "encoder_days": 14,
+  "predict_days": 7,
+  "data_start": "2026-01-02",
+  "data_end": "2026-10-22",
+  "data_days": 294,
+  "train_days": 264,
+  "interpolated_days": 3,
+  "train_mean_pm25": 72.9
+ },
+ "actual": {
+  "2026-09-22": 76.22,
+  "2026-09-23": 79.7,
+  "2026-09-24": 75.1,
+  "2026-09-25": 84.28,
+  "2026-09-26": 86.17,
+  "2026-09-27": 100.2,
+  "2026-09-28": 70.4,
+  "2026-09-29": 86.69,
+  "2026-09-30": 100.05,
+  "2026-10-01": 66.88,
+  "2026-10-02": 57.8,
+  "2026-10-03": 70.0,
+  "2026-10-04": 58.1,
+  "2026-10-05": 57.35,
+  "2026-10-06": 61.7,
+  "2026-10-07": 62.05,
+  "2026-10-08": 60.3,
+  "2026-10-09": 54.48,
+  "2026-10-10": 61.46,
+  "2026-10-11": 76.37,
+  "2026-10-12": 62.49,
+  "2026-10-13": 38.4,
+  "2026-10-14": 40.0,
+  "2026-10-15": 68.42,
+  "2026-10-16": 55.64,
+  "2026-10-17": 50.92,
+  "2026-10-18": 85.3,
+  "2026-10-19": 67.89,
+  "2026-10-20": 57.18,
+  "2026-10-21": 60.74,
+  "2026-10-22": 34.4
+ },
+ "snapshots": [
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-22",
+   "latest_observation": {
+    "date": "2026-09-22",
+    "temp_c": 30.2,
+    "humidity_pct": 76.5,
+    "wind_kmh": 10.6,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-09-23",
+     "temp_c": 30.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.67,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-24",
+     "temp_c": 30.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.45,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-25",
+     "temp_c": 30.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.0,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-26",
+     "temp_c": 30.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.23,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-27",
+     "temp_c": 30.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 84.48,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-28",
+     "temp_c": 30.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.98,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-29",
+     "temp_c": 30.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.12,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-23",
+   "latest_observation": {
+    "date": "2026-09-23",
+    "temp_c": 28.2,
+    "humidity_pct": 72.6,
+    "wind_kmh": 12.6,
+    "rainfall_mm": 13.6
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-09-24",
+     "temp_c": 28.2,
+     "condition": "Hujan",
+     "pm25": 86.9,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-25",
+     "temp_c": 28.2,
+     "condition": "Hujan",
+     "pm25": 86.18,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-26",
+     "temp_c": 28.2,
+     "condition": "Hujan",
+     "pm25": 85.24,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-27",
+     "temp_c": 28.2,
+     "condition": "Hujan",
+     "pm25": 84.46,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-28",
+     "temp_c": 28.2,
+     "condition": "Hujan",
+     "pm25": 85.99,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-29",
+     "temp_c": 28.2,
+     "condition": "Hujan",
+     "pm25": 86.14,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-30",
+     "temp_c": 28.2,
+     "condition": "Hujan",
+     "pm25": 86.23,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-24",
+   "latest_observation": {
+    "date": "2026-09-24",
+    "temp_c": 34.2,
+    "humidity_pct": 68.2,
+    "wind_kmh": 6.3,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-09-25",
+     "temp_c": 34.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.53,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-26",
+     "temp_c": 34.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.37,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-27",
+     "temp_c": 34.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 84.45,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-28",
+     "temp_c": 34.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.99,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-29",
+     "temp_c": 34.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.15,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-30",
+     "temp_c": 34.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.24,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-01",
+     "temp_c": 34.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.77,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-25",
+   "latest_observation": {
+    "date": "2026-09-25",
+    "temp_c": 28.0,
+    "humidity_pct": 84.6,
+    "wind_kmh": 8.5,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-09-26",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.66,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-27",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 84.56,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-28",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.02,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-29",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.16,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-30",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.26,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-01",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.8,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-02",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.9,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-26",
+   "latest_observation": {
+    "date": "2026-09-26",
+    "temp_c": 31.1,
+    "humidity_pct": 72.1,
+    "wind_kmh": 8.2,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-09-27",
+     "temp_c": 31.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 84.92,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-28",
+     "temp_c": 31.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.23,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-29",
+     "temp_c": 31.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.22,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-30",
+     "temp_c": 31.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.3,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-01",
+     "temp_c": 31.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.84,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-02",
+     "temp_c": 31.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.94,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-03",
+     "temp_c": 31.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.74,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-27",
+   "latest_observation": {
+    "date": "2026-09-27",
+    "temp_c": 27.1,
+    "humidity_pct": 80.8,
+    "wind_kmh": 10.9,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-09-28",
+     "temp_c": 27.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.84,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-29",
+     "temp_c": 27.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.48,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-30",
+     "temp_c": 27.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.44,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-01",
+     "temp_c": 27.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.96,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-02",
+     "temp_c": 27.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.08,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-03",
+     "temp_c": 27.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.87,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-04",
+     "temp_c": 27.1,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.11,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-28",
+   "latest_observation": {
+    "date": "2026-09-28",
+    "temp_c": 28.8,
+    "humidity_pct": 77.3,
+    "wind_kmh": 8.1,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-09-29",
+     "temp_c": 28.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.85,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-09-30",
+     "temp_c": 28.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.53,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-01",
+     "temp_c": 28.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.96,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-02",
+     "temp_c": 28.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.07,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-03",
+     "temp_c": 28.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.84,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-04",
+     "temp_c": 28.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.07,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-05",
+     "temp_c": 28.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.53,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-29",
+   "latest_observation": {
+    "date": "2026-09-29",
+    "temp_c": 27.4,
+    "humidity_pct": 81.3,
+    "wind_kmh": 10.4,
+    "rainfall_mm": 0.3
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-09-30",
+     "temp_c": 27.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.0,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-01",
+     "temp_c": 27.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.14,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-02",
+     "temp_c": 27.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.13,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-03",
+     "temp_c": 27.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.88,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-04",
+     "temp_c": 27.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.1,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-05",
+     "temp_c": 27.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.59,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-06",
+     "temp_c": 27.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.82,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-09-30",
+   "latest_observation": {
+    "date": "2026-09-30",
+    "temp_c": 28.6,
+    "humidity_pct": 76.8,
+    "wind_kmh": 8.0,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-01",
+     "temp_c": 28.6,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.63,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-02",
+     "temp_c": 28.6,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.34,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-03",
+     "temp_c": 28.6,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.93,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-04",
+     "temp_c": 28.6,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.11,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-05",
+     "temp_c": 28.6,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.64,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-06",
+     "temp_c": 28.6,
+     "condition": "Cerah / Berawan",
+     "pm25": 85.89,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-07",
+     "temp_c": 28.6,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.03,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-01",
+   "latest_observation": {
+    "date": "2026-10-01",
+    "temp_c": 28.4,
+    "humidity_pct": 82.3,
+    "wind_kmh": 8.2,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-02",
+     "temp_c": 28.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.11,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-03",
+     "temp_c": 28.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.61,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-04",
+     "temp_c": 28.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 86.75,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-05",
+     "temp_c": 28.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.31,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-06",
+     "temp_c": 28.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.52,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-07",
+     "temp_c": 28.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.63,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-08",
+     "temp_c": 28.4,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.84,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-02",
+   "latest_observation": {
+    "date": "2026-10-02",
+    "temp_c": 27.4,
+    "humidity_pct": 86.5,
+    "wind_kmh": 10.1,
+    "rainfall_mm": 7.5
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-03",
+     "temp_c": 27.4,
+     "condition": "Hujan",
+     "pm25": 89.45,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-04",
+     "temp_c": 27.4,
+     "condition": "Hujan",
+     "pm25": 88.24,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-05",
+     "temp_c": 27.4,
+     "condition": "Hujan",
+     "pm25": 88.97,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-06",
+     "temp_c": 27.4,
+     "condition": "Hujan",
+     "pm25": 88.96,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-07",
+     "temp_c": 27.4,
+     "condition": "Hujan",
+     "pm25": 88.92,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-08",
+     "temp_c": 27.4,
+     "condition": "Hujan",
+     "pm25": 89.02,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-09",
+     "temp_c": 27.4,
+     "condition": "Hujan",
+     "pm25": 88.9,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-03",
+   "latest_observation": {
+    "date": "2026-10-03",
+    "temp_c": 28.0,
+    "humidity_pct": 86.4,
+    "wind_kmh": 8.0,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-04",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.24,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-05",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.11,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-06",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.01,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-07",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.93,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-08",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.02,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-09",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.89,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-10",
+     "temp_c": 28.0,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.44,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-04",
+   "latest_observation": {
+    "date": "2026-10-04",
+    "temp_c": 25.8,
+    "humidity_pct": 88.3,
+    "wind_kmh": 12.8,
+    "rainfall_mm": 28.3
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-05",
+     "temp_c": 25.8,
+     "condition": "Hujan",
+     "pm25": 89.22,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-06",
+     "temp_c": 25.8,
+     "condition": "Hujan",
+     "pm25": 89.57,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-07",
+     "temp_c": 25.8,
+     "condition": "Hujan",
+     "pm25": 89.16,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-08",
+     "temp_c": 25.8,
+     "condition": "Hujan",
+     "pm25": 89.08,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-09",
+     "temp_c": 25.8,
+     "condition": "Hujan",
+     "pm25": 88.91,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-10",
+     "temp_c": 25.8,
+     "condition": "Hujan",
+     "pm25": 88.43,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-11",
+     "temp_c": 25.8,
+     "condition": "Hujan",
+     "pm25": 87.6,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-05",
+   "latest_observation": {
+    "date": "2026-10-05",
+    "temp_c": 28.4,
+    "humidity_pct": 78.4,
+    "wind_kmh": 11.4,
+    "rainfall_mm": 6.7
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-06",
+     "temp_c": 28.4,
+     "condition": "Hujan",
+     "pm25": 89.95,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-07",
+     "temp_c": 28.4,
+     "condition": "Hujan",
+     "pm25": 90.32,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-08",
+     "temp_c": 28.4,
+     "condition": "Hujan",
+     "pm25": 89.74,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-09",
+     "temp_c": 28.4,
+     "condition": "Hujan",
+     "pm25": 89.3,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-10",
+     "temp_c": 28.4,
+     "condition": "Hujan",
+     "pm25": 88.77,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-11",
+     "temp_c": 28.4,
+     "condition": "Hujan",
+     "pm25": 87.93,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-12",
+     "temp_c": 28.4,
+     "condition": "Hujan",
+     "pm25": 88.97,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-06",
+   "latest_observation": {
+    "date": "2026-10-06",
+    "temp_c": 27.8,
+    "humidity_pct": 78.3,
+    "wind_kmh": 8.3,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-07",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.83,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-08",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.93,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-09",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.7,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-10",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.9,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-11",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.99,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-12",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.03,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-13",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.08,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-07",
+   "latest_observation": {
+    "date": "2026-10-07",
+    "temp_c": 25.1,
+    "humidity_pct": 87.0,
+    "wind_kmh": 8.9,
+    "rainfall_mm": 3.6
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-08",
+     "temp_c": 25.1,
+     "condition": "Hujan",
+     "pm25": 91.5,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-09",
+     "temp_c": 25.1,
+     "condition": "Hujan",
+     "pm25": 90.45,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-10",
+     "temp_c": 25.1,
+     "condition": "Hujan",
+     "pm25": 89.16,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-11",
+     "temp_c": 25.1,
+     "condition": "Hujan",
+     "pm25": 88.08,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-12",
+     "temp_c": 25.1,
+     "condition": "Hujan",
+     "pm25": 89.12,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-13",
+     "temp_c": 25.1,
+     "condition": "Hujan",
+     "pm25": 89.15,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-14",
+     "temp_c": 25.1,
+     "condition": "Hujan",
+     "pm25": 89.14,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-08",
+   "latest_observation": {
+    "date": "2026-10-08",
+    "temp_c": 27.8,
+    "humidity_pct": 80.4,
+    "wind_kmh": 10.5,
+    "rainfall_mm": 0.8
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-09",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 91.6,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-10",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.15,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-11",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.4,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-12",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.33,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-13",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.22,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-14",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.16,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-15",
+     "temp_c": 27.8,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.23,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-09",
+   "latest_observation": {
+    "date": "2026-10-09",
+    "temp_c": 27.9,
+    "humidity_pct": 83.2,
+    "wind_kmh": 11.8,
+    "rainfall_mm": 0.1
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-10",
+     "temp_c": 27.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.81,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-11",
+     "temp_c": 27.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.51,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-12",
+     "temp_c": 27.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.44,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-13",
+     "temp_c": 27.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.61,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-14",
+     "temp_c": 27.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.26,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-15",
+     "temp_c": 27.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.26,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-16",
+     "temp_c": 27.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.0,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-10",
+   "latest_observation": {
+    "date": "2026-10-10",
+    "temp_c": 28.8,
+    "humidity_pct": 79.7,
+    "wind_kmh": 11.4,
+    "rainfall_mm": 7.3
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-11",
+     "temp_c": 28.8,
+     "condition": "Hujan",
+     "pm25": 89.2,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-12",
+     "temp_c": 28.8,
+     "condition": "Hujan",
+     "pm25": 92.8,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-13",
+     "temp_c": 28.8,
+     "condition": "Hujan",
+     "pm25": 91.23,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-14",
+     "temp_c": 28.8,
+     "condition": "Hujan",
+     "pm25": 89.92,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-15",
+     "temp_c": 28.8,
+     "condition": "Hujan",
+     "pm25": 89.61,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-16",
+     "temp_c": 28.8,
+     "condition": "Hujan",
+     "pm25": 89.28,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-17",
+     "temp_c": 28.8,
+     "condition": "Hujan",
+     "pm25": 88.66,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-11",
+   "latest_observation": {
+    "date": "2026-10-11",
+    "temp_c": 26.0,
+    "humidity_pct": 93.5,
+    "wind_kmh": 9.0,
+    "rainfall_mm": 3.6
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-12",
+     "temp_c": 26.0,
+     "condition": "Hujan",
+     "pm25": 92.58,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-13",
+     "temp_c": 26.0,
+     "condition": "Hujan",
+     "pm25": 94.41,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-14",
+     "temp_c": 26.0,
+     "condition": "Hujan",
+     "pm25": 91.66,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-15",
+     "temp_c": 26.0,
+     "condition": "Hujan",
+     "pm25": 90.09,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-16",
+     "temp_c": 26.0,
+     "condition": "Hujan",
+     "pm25": 89.47,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-17",
+     "temp_c": 26.0,
+     "condition": "Hujan",
+     "pm25": 88.78,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-18",
+     "temp_c": 26.0,
+     "condition": "Hujan",
+     "pm25": 87.93,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-12",
+   "latest_observation": {
+    "date": "2026-10-12",
+    "temp_c": 27.9,
+    "humidity_pct": 82.3,
+    "wind_kmh": 9.1,
+    "rainfall_mm": 5.7
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-13",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 91.92,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-14",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 92.88,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-15",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 90.85,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-16",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 89.64,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-17",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 88.82,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-18",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 87.93,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-19",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 89.25,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-13",
+   "latest_observation": {
+    "date": "2026-10-13",
+    "temp_c": 27.6,
+    "humidity_pct": 79.8,
+    "wind_kmh": 11.4,
+    "rainfall_mm": 21.2
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-14",
+     "temp_c": 27.6,
+     "condition": "Hujan",
+     "pm25": 91.74,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-15",
+     "temp_c": 27.6,
+     "condition": "Hujan",
+     "pm25": 92.81,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-16",
+     "temp_c": 27.6,
+     "condition": "Hujan",
+     "pm25": 90.6,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-17",
+     "temp_c": 27.6,
+     "condition": "Hujan",
+     "pm25": 89.03,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-18",
+     "temp_c": 27.6,
+     "condition": "Hujan",
+     "pm25": 87.94,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-19",
+     "temp_c": 27.6,
+     "condition": "Hujan",
+     "pm25": 89.27,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-20",
+     "temp_c": 27.6,
+     "condition": "Hujan",
+     "pm25": 89.26,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-14",
+   "latest_observation": {
+    "date": "2026-10-14",
+    "temp_c": 26.9,
+    "humidity_pct": 85.9,
+    "wind_kmh": 8.2,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-15",
+     "temp_c": 26.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 92.09,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-16",
+     "temp_c": 26.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 91.41,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-17",
+     "temp_c": 26.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.38,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-18",
+     "temp_c": 26.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.97,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-19",
+     "temp_c": 26.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.27,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-20",
+     "temp_c": 26.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.21,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-21",
+     "temp_c": 26.9,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.15,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-15",
+   "latest_observation": {
+    "date": "2026-10-15",
+    "temp_c": 28.7,
+    "humidity_pct": 77.6,
+    "wind_kmh": 8.5,
+    "rainfall_mm": 0.7
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-16",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 91.79,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-17",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 91.33,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-18",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.47,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-19",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.32,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-20",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.53,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-21",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.23,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-22",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.2,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-16",
+   "latest_observation": {
+    "date": "2026-10-16",
+    "temp_c": 28.7,
+    "humidity_pct": 80.6,
+    "wind_kmh": 7.8,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-17",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.42,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-18",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.51,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-19",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 92.89,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-20",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 90.52,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-21",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.36,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-22",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.13,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-23",
+     "temp_c": 28.7,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.74,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-17",
+   "latest_observation": {
+    "date": "2026-10-17",
+    "temp_c": 31.0,
+    "humidity_pct": 72.3,
+    "wind_kmh": 6.0,
+    "rainfall_mm": 5.2
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-18",
+     "temp_c": 31.0,
+     "condition": "Hujan",
+     "pm25": 88.31,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-19",
+     "temp_c": 31.0,
+     "condition": "Hujan",
+     "pm25": 93.27,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-20",
+     "temp_c": 31.0,
+     "condition": "Hujan",
+     "pm25": 91.6,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-21",
+     "temp_c": 31.0,
+     "condition": "Hujan",
+     "pm25": 89.69,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-22",
+     "temp_c": 31.0,
+     "condition": "Hujan",
+     "pm25": 89.17,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-23",
+     "temp_c": 31.0,
+     "condition": "Hujan",
+     "pm25": 88.73,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-24",
+     "temp_c": 31.0,
+     "condition": "Hujan",
+     "pm25": 88.0,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-18",
+   "latest_observation": {
+    "date": "2026-10-18",
+    "temp_c": 23.2,
+    "humidity_pct": 88.0,
+    "wind_kmh": 6.7,
+    "rainfall_mm": 0.0
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-19",
+     "temp_c": 23.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 93.29,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-20",
+     "temp_c": 23.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 94.51,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-21",
+     "temp_c": 23.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 91.42,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-22",
+     "temp_c": 23.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 89.61,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-23",
+     "temp_c": 23.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.89,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-24",
+     "temp_c": 23.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 88.1,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-25",
+     "temp_c": 23.2,
+     "condition": "Cerah / Berawan",
+     "pm25": 87.3,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-19",
+   "latest_observation": {
+    "date": "2026-10-19",
+    "temp_c": 30.4,
+    "humidity_pct": 73.9,
+    "wind_kmh": 9.5,
+    "rainfall_mm": 4.3
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-20",
+     "temp_c": 30.4,
+     "condition": "Hujan",
+     "pm25": 92.31,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-21",
+     "temp_c": 30.4,
+     "condition": "Hujan",
+     "pm25": 93.99,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-22",
+     "temp_c": 30.4,
+     "condition": "Hujan",
+     "pm25": 91.78,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-23",
+     "temp_c": 30.4,
+     "condition": "Hujan",
+     "pm25": 89.46,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-24",
+     "temp_c": 30.4,
+     "condition": "Hujan",
+     "pm25": 88.22,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-25",
+     "temp_c": 30.4,
+     "condition": "Hujan",
+     "pm25": 87.31,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-26",
+     "temp_c": 30.4,
+     "condition": "Hujan",
+     "pm25": 88.84,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-20",
+   "latest_observation": {
+    "date": "2026-10-20",
+    "temp_c": 27.9,
+    "humidity_pct": 80.1,
+    "wind_kmh": 7.9,
+    "rainfall_mm": 7.8
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-21",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 91.75,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-22",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 92.64,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-23",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 90.45,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-24",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 88.51,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-25",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 87.36,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-26",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 88.86,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-27",
+     "temp_c": 27.9,
+     "condition": "Hujan",
+     "pm25": 88.79,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-21",
+   "latest_observation": {
+    "date": "2026-10-21",
+    "temp_c": 28.3,
+    "humidity_pct": 80.5,
+    "wind_kmh": 10.9,
+    "rainfall_mm": 1.2
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-22",
+     "temp_c": 28.3,
+     "condition": "Hujan",
+     "pm25": 91.99,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-23",
+     "temp_c": 28.3,
+     "condition": "Hujan",
+     "pm25": 91.85,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-24",
+     "temp_c": 28.3,
+     "condition": "Hujan",
+     "pm25": 90.12,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-25",
+     "temp_c": 28.3,
+     "condition": "Hujan",
+     "pm25": 88.06,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-26",
+     "temp_c": 28.3,
+     "condition": "Hujan",
+     "pm25": 89.23,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-27",
+     "temp_c": 28.3,
+     "condition": "Hujan",
+     "pm25": 88.87,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-28",
+     "temp_c": 28.3,
+     "condition": "Hujan",
+     "pm25": 88.7,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  },
+  {
+   "city": "Jakarta",
+   "updated_at": "2026-10-22",
+   "latest_observation": {
+    "date": "2026-10-22",
+    "temp_c": 30.9,
+    "humidity_pct": 71.2,
+    "wind_kmh": 5.7,
+    "rainfall_mm": 14.4
+   },
+   "forecast_7_days": [
+    {
+     "date": "2026-10-23",
+     "temp_c": 30.9,
+     "condition": "Hujan",
+     "pm25": 89.64,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-24",
+     "temp_c": 30.9,
+     "condition": "Hujan",
+     "pm25": 89.73,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-25",
+     "temp_c": 30.9,
+     "condition": "Hujan",
+     "pm25": 88.99,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-26",
+     "temp_c": 30.9,
+     "condition": "Hujan",
+     "pm25": 89.35,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-27",
+     "temp_c": 30.9,
+     "condition": "Hujan",
+     "pm25": 87.2,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-28",
+     "temp_c": 30.9,
+     "condition": "Hujan",
+     "pm25": 86.44,
+     "aqi_category": "Tidak Sehat"
+    },
+    {
+     "date": "2026-10-29",
+     "temp_c": 30.9,
+     "condition": "Hujan",
+     "pm25": 86.38,
+     "aqi_category": "Tidak Sehat"
+    }
+   ]
+  }
+ ]
+}

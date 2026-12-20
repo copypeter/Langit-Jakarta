@@ -4,6 +4,8 @@ Aplikasi mobile (Flutter) untuk melihat **prediksi kualitas udara (PM2.5) Jakart
 ditenagai model **Temporal Fusion Transformer (TFT)**. Proyek AoL Artificial Intelligence (COMP6065001),
 topik SDG 11 (Sustainable Cities and Communities): *air pollution in densely populated areas*.
 
+> **"Jakarta" di data** = rata-rata 9 stasiun berlabel DKI Jakarta, termasuk 4 stasiun di Bekasi, Bogor, Tangsel, dan Depok (Jabodetabek).
+>
 > **Ruang lingkup prediksi.** Model AI hanya memprediksi **PM2.5** untuk 7 hari. Suhu dan kondisi cuaca
 > pada aplikasi adalah **pengamatan terakhir** pada data (bukan prediksi) dan ditandai demikian di layar.
 
@@ -12,8 +14,8 @@ topik SDG 11 (Sustainable Cities and Communities): *air pollution in densely pop
 |---|---|
 | `app/` | Aplikasi Flutter (`lib/`, `assets/forecast.json`, `test/`, `android/`) |
 | `backend/` | API FastAPI (`main.py`), `export_forecast.py`, `export_demo.py`, `evaluate.py`, `requirements.txt` |
-| `backend/data/` | `jakarta_daily_tft.csv` (data model), dataset pendukung ISPU, stasiun, provinsi, `climate_data.zip` |
-| `backend/model/` | `tft_jakarta_best.ckpt` (checkpoint TFT, pytorch-lightning 2.6.6) |
+| `backend/data/` | `jakarta_daily_tft.csv` (data model), dataset pendukung ISPU, stasiun, provinsi, dan `climate_data.zip` (data iklim 2010 sampai 2020, **tidak dipakai** oleh model atau aplikasi) |
+| `backend/model/` | `tft_jakarta_epoch30.ckpt` (bobot akhir setelah epoch 30, pytorch-lightning 2.6.6). Di notebook dan Drive file ini bernama `tft_jakarta_best.ckpt`, tetapi **bukan yang terbaik menurut validasi** (lihat `docs/evaluasi_model.md`) |
 | `notebooks/` | `TugasAkhirAI.ipynb` (Colab): pembuatan data harian, training TFT, uji API |
 | `docs/` | `design/` (Figma), `screenshots/` (tampilan app), `evaluasi_model.md` dan `.json` (hasil evaluasi) |
 
@@ -61,7 +63,7 @@ Path data dan model relatif terhadap `main.py`. Ganti lewat environment variable
 (mis. di Colab).
 
 ## Memasang APK di HP Android
-1. Unduh `LangitJakarta-v1.1.0.apk` dari branch [`apk-build`](../../blob/apk-build/LangitJakarta-v1.1.0.apk) (tombol *Download raw file*; repo private, perlu login dan akses). Atau build sendiri dengan perintah di atas.
+1. Unduh `LangitJakarta-v1.1.1.apk` dari branch [`apk-build`](../../blob/apk-build/LangitJakarta-v1.1.1.apk) (tombol *Download raw file*; repo private, perlu login dan akses). Atau build sendiri dengan perintah di atas.
 2. Buka file di HP dan izinkan "Install unknown apps" bila diminta.
 3. Jika Play Protect memberi peringatan, pilih "Install anyway" (APK memakai debug key, bukan Play Store).
 

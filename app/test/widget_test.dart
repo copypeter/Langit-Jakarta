@@ -23,6 +23,9 @@ void main() {
     // Hari Ini
     expect(find.text('Jakarta'), findsOneWidget);
     expect(find.text('Prediksi Kualitas Udara (PM2.5)'), findsOneWidget);
+    await tester.scrollUntilVisible(find.textContaining('belum terbukti lebih akurat'), 300,
+        scrollable: find.byType(Scrollable).first);
+    expect(find.textContaining('belum terbukti lebih akurat'), findsOneWidget);
     expect(find.text('Kelembapan'), findsOneWidget);
 
     // 7 Hari: 7 baris harian, buka detail lalu kembali

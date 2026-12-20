@@ -40,6 +40,11 @@ class ForecastScreen extends StatelessWidget {
                     previous: i > 0 ? days[i - 1] : null,
                     city: data.city))),
           ),
+        const SizedBox(height: 12),
+        const Text(
+            'Prototype. Model belum terbukti lebih akurat dari tebakan sederhana '
+            '(lihat tab Tentang). Jangan dipakai sebagai dasar keputusan kesehatan.',
+            style: TextStyle(fontSize: 12, color: kMuted)),
       ],
     );
   }

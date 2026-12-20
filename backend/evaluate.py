@@ -15,7 +15,7 @@ from pytorch_forecasting import TemporalFusionTransformer, TimeSeriesDataSet
 
 BASE = Path(__file__).resolve().parent
 DATA = os.getenv("DATA_PATH", str(BASE / "data" / "jakarta_daily_tft.csv"))
-CKPT = os.getenv("CKPT_PATH", str(BASE / "model" / "tft_jakarta_best.ckpt"))
+CKPT = os.getenv("CKPT_PATH", str(BASE / "model" / "tft_jakarta_epoch30.ckpt"))
 ENC, PRED = 14, 7
 UNK = ["pm25_concentration_ugm3", "pm10_concentration_ugm3", "ispu_calculated_index",
        "ambient_temperature_celsius", "relative_humidity_pct", "wind_speed_kmh",

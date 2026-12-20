@@ -84,8 +84,10 @@ class AboutScreen extends StatelessWidget {
           '"ulang nilai terakhir" mencapai 14,3 µg/m³, jadi model ini belum '
           'lebih baik dari baseline.'),
       _section('Keterbatasan',
-          'Data hanya 294 hari dan dipakai untuk demonstrasi. Jangan '
-          'dipakai sebagai dasar keputusan kesehatan.'),
+          'Data hanya 294 hari dan dipakai untuk demonstrasi. Angka "Jakarta" '
+          'adalah rata-rata 9 stasiun berlabel DKI Jakarta di dataset, termasuk '
+          '4 stasiun di Bekasi, Bogor, Tangsel, dan Depok. Jangan dipakai '
+          'sebagai dasar keputusan kesehatan.'),
     ]);
   }
 }

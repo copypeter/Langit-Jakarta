@@ -49,6 +49,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-22",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-22",
     "temp_c": 30.2,
@@ -111,6 +112,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-23",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-23",
     "temp_c": 28.2,
@@ -173,6 +175,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-24",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-24",
     "temp_c": 34.2,
@@ -235,6 +238,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-25",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-25",
     "temp_c": 28.0,
@@ -297,6 +301,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-26",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-26",
     "temp_c": 31.1,
@@ -359,6 +364,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-27",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-27",
     "temp_c": 27.1,
@@ -421,6 +427,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-28",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-28",
     "temp_c": 28.8,
@@ -483,6 +490,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-29",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-29",
     "temp_c": 27.4,
@@ -545,6 +553,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-09-30",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-09-30",
     "temp_c": 28.6,
@@ -607,6 +616,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-01",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-01",
     "temp_c": 28.4,
@@ -669,6 +679,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-02",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-02",
     "temp_c": 27.4,
@@ -731,6 +742,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-03",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-03",
     "temp_c": 28.0,
@@ -793,6 +805,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-04",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-04",
     "temp_c": 25.8,
@@ -855,6 +868,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-05",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-05",
     "temp_c": 28.4,
@@ -917,6 +931,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-06",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-06",
     "temp_c": 27.8,
@@ -979,6 +994,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-07",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-07",
     "temp_c": 25.1,
@@ -1041,6 +1057,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-08",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-08",
     "temp_c": 27.8,
@@ -1103,6 +1120,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-09",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-09",
     "temp_c": 27.9,
@@ -1165,6 +1183,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-10",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-10",
     "temp_c": 28.8,
@@ -1227,6 +1246,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-11",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-11",
     "temp_c": 26.0,
@@ -1289,6 +1309,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-12",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-12",
     "temp_c": 27.9,
@@ -1351,6 +1372,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-13",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-13",
     "temp_c": 27.6,
@@ -1413,6 +1435,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-14",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-14",
     "temp_c": 26.9,
@@ -1475,6 +1498,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-15",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-15",
     "temp_c": 28.7,
@@ -1537,6 +1561,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-16",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-16",
     "temp_c": 28.7,
@@ -1599,6 +1624,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-17",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-17",
     "temp_c": 31.0,
@@ -1661,6 +1687,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-18",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-18",
     "temp_c": 23.2,
@@ -1723,6 +1750,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-19",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-19",
     "temp_c": 30.4,
@@ -1785,6 +1813,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-20",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-20",
     "temp_c": 27.9,
@@ -1847,6 +1876,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-21",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-21",
     "temp_c": 28.3,
@@ -1909,6 +1939,7 @@
   {
    "city": "Jakarta",
    "updated_at": "2026-10-22",
+   "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
    "latest_observation": {
     "date": "2026-10-22",
     "temp_c": 30.9,

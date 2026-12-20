@@ -1,6 +1,7 @@
 {
   "city": "Jakarta",
   "updated_at": "2026-10-22",
+  "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
   "latest_observation": {
     "date": "2026-10-22",
     "temp_c": 30.9,

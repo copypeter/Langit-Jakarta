@@ -10,7 +10,8 @@ from pytorch_forecasting import TemporalFusionTransformer, TimeSeriesDataSet
 # (mis. di Colab: DATA_PATH=/content/drive/MyDrive/.../jakarta_daily_tft.csv).
 BASE_DIR = Path(__file__).resolve().parent
 DATA_PATH = os.getenv("DATA_PATH", str(BASE_DIR / "data" / "jakarta_daily_tft.csv"))
-CKPT_PATH = os.getenv("CKPT_PATH", str(BASE_DIR / "model" / "tft_jakarta_best.ckpt"))
+# Checkpoint = bobot akhir setelah epoch 30 (bukan yang terbaik menurut validasi).
+CKPT_PATH = os.getenv("CKPT_PATH", str(BASE_DIR / "model" / "tft_jakarta_epoch30.ckpt"))
 
 app = FastAPI(title="Jakarta Air & Weather AI API")
 
@@ -126,6 +127,8 @@ def run_forecast_7_days():
     return {
         "city": "Jakarta",
         "updated_at": last_date.strftime("%Y-%m-%d"),
+        # Hanya pm25 dan aqi_category yang berasal dari model.
+        "weather_note": "temp_c dan condition disalin dari pengamatan terakhir (latest_observation), bukan hasil prediksi.",
         # Pengamatan terakhir (bukan prediksi), ditampilkan app sebagai info cuaca.
         "latest_observation": {
             "date": last_date.strftime("%Y-%m-%d"),

@@ -77,6 +77,11 @@ class TodayScreen extends StatelessWidget {
             'Hanya PM2.5 yang diprediksi model AI. Suhu, kelembapan, angin, '
             'dan hujan adalah pengamatan terakhir, bukan prediksi.',
             style: TextStyle(fontSize: 12, color: kMuted)),
+        const SizedBox(height: 12),
+        const Text(
+            'Prototype. Model belum terbukti lebih akurat dari tebakan sederhana '
+            '(lihat tab Tentang). Jangan dipakai sebagai dasar keputusan kesehatan.',
+            style: TextStyle(fontSize: 12, color: kMuted)),
       ],
     );
   }
